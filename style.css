@@ -1,3 +1,7 @@
+. {
+    background-color: #F5F4F0;
+}
+
 .divider {
   width: 100%;
   height: 1px;
@@ -33,7 +37,9 @@ main {
 
 .hero img {
     width: 100%;
+    height: 660px;
     border-radius: 28px;
+    object-fit: cover;
 }
 
 .hero p {
@@ -46,7 +52,7 @@ main {
     margin-bottom: 40px;
 }
 
-/* Seção destinos turísticos */
+/* Seção para amantes de história */
 
 .destinos h2 {
     font-size: 32px;
@@ -68,3 +74,92 @@ main {
     margin-bottom: 64px;
 }
 
+
+/* Seção de Templos*/
+.destino-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; 
+    border-radius: 28px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    object-position: center;
+}
+
+.destino-card {
+    margin-bottom: 48px;
+}
+
+.destino-card h3 {
+    color: #1B1B1B;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.destino-card p {
+    font-size: 16px;
+    font-weight: normal;
+    color: #333333;
+}
+
+#hist_blue {
+    color: #0C51A7;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 1px;
+}
+
+ul li::marker {
+  color: #333333;
+}
+
+#Casais {
+    color:#591B98;
+    text-size: 16px;
+    font-weight: bold;
+}
+
+#familias {
+    color:#E5245E;
+    text-size: 16px;
+    font-weight: bold;
+}
+
+#Orçamento {
+    color:#E95E10;
+    text-size: 16px;
+    font-weight: bold;
+
+}
+
+.destino-card h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333333;
+    margin-top: 1px;
+    margin-bottom: 8px;
+}
+
+ul {
+    margin-top: 0;
+    padding-left: 30px; /* Mantém o recuo das bolinhas */
+}
+
+#fim_page {
+    font-size: 16px;
+    font-weight: normal;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+footer p{ 
+    font-size: 16px;
+    font-weight: normal;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 48px;
+
+}
