@@ -1,0 +1,70 @@
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+main {
+    margin-top: 88px;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 137px;
+
+}
+
+.textcolor {
+    color: #E1624F;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #1B1B1B;
+    padding-bottom: 20px;
+    margin-top: 8px;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 28px;
+}
+
+.hero p {
+    color: #333333;
+    text-align: center;
+    font-weight: normal;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 24px;
+    margin-bottom: 40px;
+}
+
+/* Seção destinos turísticos */
+
+.destinos h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1B1B1B;
+    margin-top: 2px;
+    margin-bottom: 8px;
+}
+
+.destinos {
+    margin-top: 64px;
+}
+
+.destinos p {
+    font-size: 16px;
+    font-weight: normal
+    text-align: left;
+    color: #333333;
+    margin-bottom: 64px;
+}
+
